@@ -1,0 +1,122 @@
+/* Importamos una tipografía moderna, limpia y muy agradable a la vista */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f3f4f6; /* Gris claro de fondo para descansar la vista */
+    color: #1f2937;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a1e; /* Verde oscuro institucional */
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-bottom: 4px solid #2e7d32; /* Línea verde brillante de acento */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #a5d6a7;
+    letter-spacing: 1px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Sombra suave para dar relieve */
+}
+
+/* Diseño de los selectores y etiquetas */
+label {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #374151;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 2px solid #e5e7eb;
+    background-color: #f9fafb;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #1f2937;
+    transition: border-color 0.2s;
+    box-sizing: border-box;
+}
+
+select:focus {
+    outline: none;
+    border-color: #2e7d32; /* El borde cambia al verde de acento al hacer clic */
+    background-color: #ffffff;
+}
+
+/* Títulos internos de los grupos de formularios */
+.grupo-formulario h3 {
+    color: #2e7d32;
+    border-left: 4px solid #2e7d32;
+    padding-left: 10px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* BOTÓN DE CALCULAR LLAMATIVO */
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%); /* Degradado verde potente */
+    color: white;
+    padding: 15px;
+    border: none;
+    margin-top: 35px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3); /* Brillo inferior sutil */
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-2px); /* Pequeño salto hacia arriba al pasar el mouse */
+    box-shadow: 0 6px 20px rgba(46, 125, 50, 0.5); /* Incrementa el brillo */
+    background: linear-gradient(135deg, #388e3c 0%, #2e7d32 100%);
+}
+
+button:active {
+    transform: translateY(1px); /* Efecto de hundimiento al hacer clic */
+}
+
+/* Panel de Resultados del Reporte Ejecutivo */
+.resultado {
+    margin-top: 40px;
+    padding: 25px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.hidden {
+    display: none;
+}

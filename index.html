@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculador Ergonómico Profesional</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Plataforma de Evaluación Ergonómica</h1>
+        <p>REBA • RULA • ROSA • OCRA</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="selector-metodo">
+            <label for="metodo">Selecciona el Método de Análisis:</label>
+            <select id="metodo" onchange="cambiarMetodo()">
+                <option value="reba">REBA (Evaluación Postural Global)</option>
+                <option value="rula">RULA (Carga en Extremidades Superiores)</option>
+                <option value="rosa">ROSA (Puestos de Oficina / Pantallas)</option>
+                <option value="ocra">OCRA Checklist (Movimientos Repetitivos)</option>
+            </select>
+        </section>
+
+        <section class="formulario-evaluacion">
+            <div id="campos-dinamicos">
+                </div>
+
+            <button type="button" onclick="calcularResultado()">Calcular Nivel de Riesgo</button>
+        </section>
+
+        <section id="panel-resultado" class="resultado hidden">
+            </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
